@@ -1,0 +1,6 @@
+# 即時人臉比對程式依賴
+# 安裝前請先安裝「系統級 CMake」（見下方說明）
+
+opencv-python>=4.5.0
+numpy>=1.19.0
+face_recognition>=1.3.0
